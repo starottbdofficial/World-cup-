@@ -27,16 +27,7 @@
 - 💬 **Telegram চ্যানেল:** [t.me/ibstvbdn](https://t.me/ibstvbdn)
 - 📞 **WhatsApp:** `+8801610598422`
 
----
 
-## ⚙️ এই রিপোজিটরির প্লেলিস্ট (`playlist.m3u`) সম্পর্কে
-
-এই রিপোজিটরিটি GitHub Actions-এর মাধ্যমে **প্রতি ১ ঘণ্টা পরপর অটো-আপডেট** হয় এবং নিচের দুটি সোর্স থেকে চ্যানেল সংগ্রহ করে `playlist.m3u` তৈরি করে:
-
-1. **Star নেটওয়ার্ক চ্যানেলসমূহ:** `kodi-test-3-` (`channels_all.m3u`) থেকে শুধু **Star** যুক্ত চ্যানেলগুলো ফিল্টার করে নেওয়া হয়।
-2. **SM-IPTV কালেকশন:** `SM-IPTV` (`ottpl_sm.m3u`) প্লেলিস্টের সব চ্যানেল যুক্ত করা হয়।
-
----
 
 **Playlist Owner:** STAR OTT BD  
 **Playlist Creator:** MD Shakib Hasan  
