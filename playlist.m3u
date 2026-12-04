@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-03 21:48:07 UTC
+# Playlist update dates and times: 2026-12-04 04:03:48 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -23,6 +23,30 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628
 
 #EXTINF:-1 tvg-id="StarMaaMovies.in@HD" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/2722/1782288522722-h.jpg" group-title="MOVIES", Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+
+#EXTINF:-1 tvg-id="58" tvg-logo="https://i.postimg.cc/XYZzxt83/STAR-JALSHA.png" group-title="INDIAN BANGLA", STAR JALSHA
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/58.m3u8
+
+#EXTINF:-1 tvg-id="5" tvg-logo="https://i.postimg.cc/hGVdbCWv/Star-Sports-1.jpg" group-title="SPORTS", STAR SPORTS 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8
+
+#EXTINF:-1 tvg-id="6" tvg-logo="https://i.postimg.cc/jjy7Q80w/Star-Sports-2.jpg" group-title="SPORTS", STAR SPORTS 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
+
+#EXTINF:-1 tvg-id="7" tvg-logo="https://i.postimg.cc/85sw40LV/Star-Sports-Select-1.jpg" group-title="SPORTS", STAR SPORTS SELECT 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
+
+#EXTINF:-1 tvg-id="8" tvg-logo="https://i.postimg.cc/2jsTdTyR/Star-Sports-Select-2.jpg" group-title="SPORTS", STAR SPORTS SELECT 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8
+
+#EXTINF:-1 tvg-id="9" tvg-logo="https://i.postimg.cc/mrLmzDDk/Star-Sports-3.jpg" group-title="SPORTS", STAR SPORTS 3
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8
+
+#EXTINF:-1 tvg-id="53" tvg-logo="https://i.postimg.cc/B64ymc43/Star-Plus.jpg" group-title="INDIAN", STAR PLUS
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/53.m3u8
+
+#EXTINF:-1 tvg-id="54" tvg-logo="https://i.postimg.cc/SQZ5GM52/Star-Movies.jpg" group-title="MOVIES", STAR MOVIES HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8
 
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png" group-title="SPORTS", Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
