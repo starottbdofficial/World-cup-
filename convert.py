@@ -2,9 +2,25 @@ import re
 from datetime import datetime, timezone
 import requests
 
-# Source M3U URLs
-STAR_ONLY_M3U_URL = "https://raw.githubusercontent.com/aieditsram-svg/kodi-test-3-/refs/heads/main/channels_all.m3u"
-ALL_CHANNELS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u"
+# Source M3U URLs: (label, url, star_only)
+SOURCES = [
+    (
+        "Source 1 (kodi-test-3 Star)",
+        "https://raw.githubusercontent.com/aieditsram-svg/kodi-test-3-/refs/heads/main/channels_all.m3u",
+        True,
+    ),
+    (
+        "Source 2 (SM-IPTV new_isp Star)",
+        "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/new_isp.m3u",
+        True,
+    ),
+    (
+        "Source 3 (SM-IPTV ottpl_sm All)",
+        "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/ottpl_sm.m3u",
+        False,
+    ),
+]
+
 OUTPUT_M3U = "playlist.m3u"
 
 # Keywords used to match channel names and assign updated categories
@@ -12,7 +28,7 @@ CATEGORY_KEYWORDS = {
     "SPORTS": [
         "sport", "sports", "t sports", "star sports", "sony ten", "ten", "cricket", "football",
         "eurosport", "willow", "ptv sports", "sky sports", "fancode", "sports18", "tsports",
-        "astro cricket", "beIN sports", "bein", "espn", "fox sports"
+        "astro cricket", "bein sports", "bein", "espn", "fox sports"
     ],
     "ISLAMIC": [
         "islam", "islamic", "quran", "makkah", "madinah", "peace tv", "iqra", "madani",
@@ -211,26 +227,22 @@ def main():
     combined_channels = []
     any_success = False
 
-    print("Fetching Star channels source M3U...")
-    star_m3u_text = fetch_text(STAR_ONLY_M3U_URL)
-    if star_m3u_text:
-        any_success = True
-        parsed_star = parse_m3u(star_m3u_text)
-        filtered_star = [ch for ch in parsed_star if is_star_channel(ch)]
-        print(f"Found {len(filtered_star)} Star channels out of {len(parsed_star)} total in Source 1.")
-        combined_channels.extend(filtered_star)
-    else:
-        print("Warning: Could not fetch Source 1 (Star channels).")
+    for label, url, star_only in SOURCES:
+        print(f"Fetching {label}...")
+        m3u_text = fetch_text(url)
+        if not m3u_text:
+            print(f"Warning: Could not fetch {label}.")
+            continue
 
-    print("Fetching full channels source M3U...")
-    all_m3u_text = fetch_text(ALL_CHANNELS_M3U_URL)
-    if all_m3u_text:
         any_success = True
-        parsed_all = parse_m3u(all_m3u_text)
-        print(f"Found {len(parsed_all)} channels in Source 2.")
-        combined_channels.extend(parsed_all)
-    else:
-        print("Warning: Could not fetch Source 2 (All channels).")
+        parsed = parse_m3u(m3u_text)
+        if star_only:
+            filtered = [ch for ch in parsed if is_star_channel(ch)]
+            print(f"Found {len(filtered)} Star channels out of {len(parsed)} total in {label}.")
+            combined_channels.extend(filtered)
+        else:
+            print(f"Found {len(parsed)} channels in {label}.")
+            combined_channels.extend(parsed)
 
     if any_success and combined_channels:
         print("Categorizing channels and generating M3U playlist...")
