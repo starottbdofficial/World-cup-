@@ -11,7 +11,7 @@ SOURCES = [
     ),
     (
         "Source 2 (SM-IPTV new_isp Star)",
-        "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/refs/heads/main/new_isp.m3u",
+        "https://sxcce.dpdns.org/playlist.m3u",
         True,
     ),
     (
