@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-26 23:17:51 UTC
+# Playlist update dates and times: 2026-12-27 03:51:05 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -165,17 +165,11 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 29 [Wusum Stars FC vs. Western United FC | Premier League - Sierra Leone (2026-12-26 17:15:00)]
-https://sxcce.dpdns.org/live/1256231.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 02 [Police Force FC vs. Golden Stars FC | GFF Men's Super 16 Cup - Guyana (2026-12-26 23:30:00)]
+https://sxcce.dpdns.org/live/1256259.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 31 [Bullom Stars FC vs. Mighty Blackpool FC | Premier League - Sierra Leone (2026-12-26 17:15:00)]
-https://sxcce.dpdns.org/live/1256229.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="SPORTS", FR| DAZN 32 [Bai Bureh Warriors FC vs. Star Sport Academy | Premier League - Sierra Leone (2026-12-26 17:15:00)]
-https://sxcce.dpdns.org/live/1256228.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 42 [Police Force FC vs. Golden Stars FC | GFF Men's Super 16 Cup - Guyana (2026-12-26 23:30:00)]
-https://sxcce.dpdns.org/live/1256218.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 44 [Red Stars vs. Inter Club | Championnat National Direct Ligue 1 (2026-12-27 16:00:00)]
+https://sxcce.dpdns.org/live/1256216.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
