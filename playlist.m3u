@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-27 10:54:26 UTC
+# Playlist update dates and times: 2026-12-27 17:14:52 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -165,11 +165,11 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 02 [Police Force FC vs. Golden Stars FC | GFF Men's Super 16 Cup - Guyana (2026-12-26 23:30:00)]
-https://sxcce.dpdns.org/live/1256259.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 23 [Red Stars vs. Inter Club | Championnat National Direct Ligue 1 (2026-12-27 16:00:00)]
+https://sxcce.dpdns.org/live/1256237.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 44 [Red Stars vs. Inter Club | Championnat National Direct Ligue 1 (2026-12-27 16:00:00)]
-https://sxcce.dpdns.org/live/1256216.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 40 [Diamond Stars FC vs. Kamboi Eagles FC | Premier League - Sierra Leone (2026-12-27 17:15:00)]
+https://sxcce.dpdns.org/live/1256220.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -525,6 +525,9 @@ https://sxcce.dpdns.org/live/1249357.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
 https://sxcce.dpdns.org/live/1249332.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL LIVE 04 [7pm Stars @ Canadiens]
+https://sxcce.dpdns.org/live/173940.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
 
@@ -702,8 +705,8 @@ https://sxcce.dpdns.org/live/150153.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/isr/sp5st.png" group-title="SPORTS", IL| YES-SPORT 5 STARS HD
 https://sxcce.dpdns.org/live/33753.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 92 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
-https://sxcce.dpdns.org/live/1527879.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 85 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
+https://sxcce.dpdns.org/live/1527872.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/MALAY/astrostrv.png" group-title="INDIAN", MY| STAR VIJAY HD
 https://sxcce.dpdns.org/live/34478.m3u8
@@ -732,11 +735,17 @@ https://sxcce.dpdns.org/live/1171465.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/247.png" group-title="MOVIES", 24/7-EN - STAR TREK MOVIES
 https://sxcce.dpdns.org/live/1171685.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 116 [Hockey: Stars vs. Canadiens (Canadiens Broadcast) (2026-12-27 18:30:00)]
-https://sxcce.dpdns.org/live/29493.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 031 [Dallas Stars vs. Montreal Canadiens Dec 27 6:30PM ET (2026-12-27 18:30:00)]
+https://sxcce.dpdns.org/live/29578.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 117 [Hockey: Stars vs. Canadiens (Stars Broadcast) (2026-12-27 18:30:05)]
-https://sxcce.dpdns.org/live/29492.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 032 [Dallas Stars vs. Montreal Canadiens Dec 27 6:30PM ET (2026-12-27 18:30:05)]
+https://sxcce.dpdns.org/live/29577.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 298 [Hockey: Stars vs. Senators (Senators Broadcast) (2026-12-29 18:30:30)]
+https://sxcce.dpdns.org/live/1237610.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 299 [Hockey: Stars vs. Senators (Stars Broadcast) (2026-12-29 18:30:35)]
+https://sxcce.dpdns.org/live/1237609.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/xx/p18.png" group-title="INDIAN", XXX| STARS : ANGELA WHITE
 https://sxcce.dpdns.org/live/33709.m3u8
