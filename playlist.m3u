@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-28 01:53:41 UTC
+# Playlist update dates and times: 2026-12-28 09:11:35 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -524,9 +524,6 @@ https://sxcce.dpdns.org/live/1249357.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
 https://sxcce.dpdns.org/live/1249332.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL LIVE 04 [7pm Stars @ Canadiens]
-https://sxcce.dpdns.org/live/173940.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
