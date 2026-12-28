@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-28 09:11:35 UTC
+# Playlist update dates and times: 2026-12-28 20:31:34 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -57,6 +57,9 @@ https://sxcce.dpdns.org/live/1342.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 24 [Iberia 1999 vs Red Star Belgrade 5:45 PM]
 https://sxcce.dpdns.org/live/1351.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
+https://sxcce.dpdns.org/live/1206613.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/stplay1/flg.png" group-title="INDIAN", AR-SP| StarzPlay /AD PREMIER 1 FHD
 https://sxcce.dpdns.org/live/1236874.m3u8
 
@@ -71,27 +74,6 @@ https://sxcce.dpdns.org/live/1236871.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/stplay1/flg.png" group-title="SPORTS", AR-SP| StarzPlay / AD SPORTS 2 +
 https://sxcce.dpdns.org/live/1236870.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR MOVIES HD
-https://sxcce.dpdns.org/live/1287685.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR FILMS HEVC
-https://sxcce.dpdns.org/live/1287691.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR FILMS HD
-https://sxcce.dpdns.org/live/1287687.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| STAR MOVIES HEVC
-https://sxcce.dpdns.org/live/1287693.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR LIFE HD
-https://sxcce.dpdns.org/live/1287686.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR SERIES HD
-https://sxcce.dpdns.org/live/1287684.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR SERIRES HEVC
-https://sxcce.dpdns.org/live/1287690.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/flg.png" group-title="INDIAN", ✦●✦ STARZPLAY ✦●✦
 https://sxcce.dpdns.org/live/225572.m3u8
@@ -135,14 +117,32 @@ https://sxcce.dpdns.org/live/19140.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/sgoldd0.png" group-title="MOVIES", AR| STAR GOLD HD
 https://sxcce.dpdns.org/live/3336.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR MOVIES HD
+https://sxcce.dpdns.org/live/1287685.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR FILMS HEVC
+https://sxcce.dpdns.org/live/1287691.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR FILMS HD
+https://sxcce.dpdns.org/live/1287687.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| STAR MOVIES HEVC
+https://sxcce.dpdns.org/live/1287693.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR LIFE HD
+https://sxcce.dpdns.org/live/1287686.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR SERIES HD
+https://sxcce.dpdns.org/live/1287684.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SPORTS", BEIN| BEIN STAR SERIRES HEVC
+https://sxcce.dpdns.org/live/1287690.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/fwc/osnsw.png" group-title="INDIAN", AR| OSN Star World
 https://sxcce.dpdns.org/live/358745.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/starmov.png" group-title="MOVIES", OSN| OSN STAR MOVIES
 https://sxcce.dpdns.org/live/22824.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
-https://sxcce.dpdns.org/live/1206613.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/egyy/strcn2.png" group-title="MOVIES", EGY| STAR CINEMA 1
 https://sxcce.dpdns.org/live/2596.m3u8
@@ -165,11 +165,8 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 23 [Red Stars vs. Inter Club | Championnat National Direct Ligue 1 (2026-12-27 16:00:00)]
-https://sxcce.dpdns.org/live/1256237.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 40 [Diamond Stars FC vs. Kamboi Eagles FC | Premier League - Sierra Leone (2026-12-27 17:15:00)]
-https://sxcce.dpdns.org/live/1256220.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 19 [Colley Stars FC vs. BST Galaxy FC | GFF League - Gambia (2026-12-28 17:00:00)]
+https://sxcce.dpdns.org/live/1256241.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -212,12 +209,6 @@ https://sxcce.dpdns.org/live/4890.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/d53b65fb0d30279b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F08%2FStar_Movies_2023.svg%2F960px-Star_Movies_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fpor%2FSTAR+MOVIES.png" group-title="MOVIES", PT| STAR MOVIES FHD
 https://sxcce.dpdns.org/live/30678.m3u8
-
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/caedb8f78fec1a0c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FStar_Channel_2023.svg%2F960px-Star_Channel_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fnl%2Ffx.png" group-title="INDIAN", NL| STAR CHANNEL FHD
-https://sxcce.dpdns.org/live/825.m3u8
-
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/caedb8f78fec1a0c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FStar_Channel_2023.svg%2F960px-Star_Channel_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fnl%2Ffx.png" group-title="INDIAN", NL| STAR CHANNEL HD
-https://sxcce.dpdns.org/live/2916.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/nl/VIDEOLAND.png" group-title="INDIAN", NL| VIDEOLAND PAWN STARTS HIT THE ROAD HD
 https://sxcce.dpdns.org/live/933221.m3u8
@@ -297,15 +288,6 @@ https://sxcce.dpdns.org/live/1172811.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/fin/C MORE STARS.png" group-title="INDIAN", NO| C MORE STARS FHD
 https://sxcce.dpdns.org/live/22389.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NdITPCk.png" group-title="INDIAN", PL| STARS TV HD
-https://sxcce.dpdns.org/live/22541.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OmBRP46.png" group-title="INDIAN", SH| BLUE STARS
-https://sxcce.dpdns.org/live/100360.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/swz/str.png" group-title="INDIAN", SH| STAR TV HD
-https://sxcce.dpdns.org/live/31035.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300" group-title="SPORTS", RO| ANTENA STARS FHD
 https://sxcce.dpdns.org/live/31157.m3u8
 
@@ -333,10 +315,10 @@ https://sxcce.dpdns.org/live/18936.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", BG| TRACE SPORT STARS FHD
 https://sxcce.dpdns.org/live/18932.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZBt6beo.png" group-title="INDIAN", GR| STAR HD
+#EXTINF:-1 tvg-logo="https://lo1.in/gr/str.png" group-title="INDIAN", GR| STAR HD
 https://sxcce.dpdns.org/live/22655.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZBt6beo.png" group-title="INDIAN", GR| STAR FHD
+#EXTINF:-1 tvg-logo="https://lo1.in/gr/str.png" group-title="INDIAN", GR| STAR FHD
 https://sxcce.dpdns.org/live/31112.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VBqVkno.png" group-title="INDIAN", GR| START HD
@@ -351,14 +333,23 @@ https://sxcce.dpdns.org/live/31439.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/gr/novapr.png" group-title="INDIAN", GR| NOVA PREMIERE STARZ
 https://sxcce.dpdns.org/live/1161734.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/cz/flag.png" group-title="MOVIES", CZ| FILMBOX STARS
-https://sxcce.dpdns.org/live/102494.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NdITPCk.png" group-title="INDIAN", PL| STARS TV HD
+https://sxcce.dpdns.org/live/22541.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OmBRP46.png" group-title="INDIAN", SH| BLUE STARS
+https://sxcce.dpdns.org/live/100360.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/swz/str.png" group-title="INDIAN", SH| STAR TV HD
+https://sxcce.dpdns.org/live/31035.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/Latvia/starc.png" group-title="MOVIES", LV| STAR CINEMA FHD
 https://sxcce.dpdns.org/live/6587.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="INDIAN", LV| STAR FAMILY FHD
 https://sxcce.dpdns.org/live/6585.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/cz/flag.png" group-title="MOVIES", CZ| FILMBOX STARS
+https://sxcce.dpdns.org/live/102494.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/alb/fxmv.png" group-title="MOVIES", AL| STAR MOVIE HD
 https://sxcce.dpdns.org/live/180141.m3u8
@@ -393,9 +384,6 @@ https://sxcce.dpdns.org/live/180120.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/alb/strflm.png" group-title="MOVIES", AL| STARFILM 10 HD
 https://sxcce.dpdns.org/live/180119.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/alb/fx.png" group-title="INDIAN", AL| STAR CHANNEL HD
-https://sxcce.dpdns.org/live/33228.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/11PVpHQ.png" group-title="INDIAN", AL| STAR PLUS HD
 https://sxcce.dpdns.org/live/22614.m3u8
 
@@ -410,6 +398,9 @@ https://sxcce.dpdns.org/live/33224.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/alb/fxlf.png" group-title="INDIAN", AL| STAR LIFE HD
 https://sxcce.dpdns.org/live/33235.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/alb/fx.png" group-title="INDIAN", AL| STAR CHANNEL HD
+https://sxcce.dpdns.org/live/33228.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bLhzfri.png" group-title="INDIAN", EXYU| SUPER STAR TV HD
 https://sxcce.dpdns.org/live/50664.m3u8
@@ -519,11 +510,11 @@ https://sxcce.dpdns.org/live/4955.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eE9FzEP.png" group-title="CARTOON", US| STARZ KIDS & FAMILY (EAST) FHD
 https://sxcce.dpdns.org/live/32186.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 294 [FloHockey: STAR U18 Prep vs Wenatchee (Home) (2026-12-12 12:03:30)]
-https://sxcce.dpdns.org/live/1249357.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/Victory.png" group-title="INDIAN", US| VICTORY+ 001 [THSCA Game of the Week : Frisco Lone Star at Melissa (2026-09-25 19:55:00)]
+https://sxcce.dpdns.org/live/1242875.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
-https://sxcce.dpdns.org/live/1249332.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/cinemania.png" group-title="INDIAN", US| LEGO STAR WARS FHD
+https://sxcce.dpdns.org/live/1364842.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
@@ -531,23 +522,32 @@ https://sxcce.dpdns.org/live/18783.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ca/AHL.png" group-title="INDIAN", US| AHL : Texas Stars
 https://sxcce.dpdns.org/live/910234.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/cinemania.png" group-title="INDIAN", US| LEGO STAR WARS FHD
-https://sxcce.dpdns.org/live/1364842.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 294 [FloHockey: STAR U18 Prep vs Wenatchee (Home) (2026-12-12 12:03:30)]
+https://sxcce.dpdns.org/live/1249357.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/Victory.png" group-title="INDIAN", US| VICTORY+ 001 [THSCA Game of the Week : Frisco Lone Star at Melissa (2026-09-25 19:55:00)]
-https://sxcce.dpdns.org/live/1242875.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
+https://sxcce.dpdns.org/live/1249332.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
-https://sxcce.dpdns.org/live/31709.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 236 [Hockey: Stars vs. Senators (Senators Broadcast) (2026-12-29 18:30:40)]
+https://sxcce.dpdns.org/live/29373.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dtbQzs4.png" group-title="INDIAN", CA| STARZ 2 HD
-https://sxcce.dpdns.org/live/31710.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 237 [Hockey: Stars vs. Senators (Stars Broadcast) (2026-12-29 18:30:45)]
+https://sxcce.dpdns.org/live/29372.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 498 [ESPN+: Stars vs. Blue (2026-12-30 20:01:15)]
+https://sxcce.dpdns.org/live/1342417.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fstrchan.png" group-title="INDIAN", MX| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/1209.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/d436daee6ff5f4a7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5e%2FStar_TVE_2026.svg%2F960px-Star_TVE_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fflg.png" group-title="INDIAN", MX| STAR TVE HD
 https://sxcce.dpdns.org/live/3986.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
+https://sxcce.dpdns.org/live/31709.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dtbQzs4.png" group-title="INDIAN", CA| STARZ 2 HD
+https://sxcce.dpdns.org/live/31710.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/car/starcmd.png" group-title="INDIAN", CAR| STAR COMEDY FHD
 https://sxcce.dpdns.org/live/96611.m3u8
@@ -584,6 +584,36 @@ https://sxcce.dpdns.org/live/778408.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143842_ld_h15_aa.png?lock=720x540" group-title="SPORTS", BAB| STAR SPORTS 1 TAMIL
 https://sxcce.dpdns.org/live/778407.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/isr/sp5st.png" group-title="SPORTS", IL| YES-SPORT 5 STARS HD
+https://sxcce.dpdns.org/live/33753.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143835_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 FHD
+https://sxcce.dpdns.org/live/131389.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143844_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 2 FHD
+https://sxcce.dpdns.org/live/131388.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143848_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS SELECT 1 FHD
+https://sxcce.dpdns.org/live/131387.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143850_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS SELECT 2 FHD
+https://sxcce.dpdns.org/live/131386.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/pk/d2.png" group-title="SPORTS", PK| STAR SPORTS 3 SD
+https://sxcce.dpdns.org/live/131385.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143839_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 HINDI FHD
+https://sxcce.dpdns.org/live/131384.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143842_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 TAMIL
+https://sxcce.dpdns.org/live/131383.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 KANNADA
+https://sxcce.dpdns.org/live/131382.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/pk/st.png" group-title="INDIAN", PK| STAR ASIA NEWS FHD
+https://sxcce.dpdns.org/live/150153.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143831_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR PLUS FHD
 https://sxcce.dpdns.org/live/97524.m3u8
@@ -633,18 +663,6 @@ https://sxcce.dpdns.org/live/97522.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143850_ld_h15_aa.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS SELECT 2  FHD
 https://sxcce.dpdns.org/live/96681.m3u8
 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s144079_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR VIJAY FHD
-https://sxcce.dpdns.org/live/33621.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143842_ld_h15_aa.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 1 TAMIL
-https://sxcce.dpdns.org/live/132102.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s158352_ld_h15_ab.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 2 TAMIL
-https://sxcce.dpdns.org/live/1105697.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143833_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR PRAVAH FHD
-https://sxcce.dpdns.org/live/132110.m3u8
-
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143825_ld_h15_aa.png?lock=720x540" group-title="MOVIES", IN| STAR MAA MOVIES FHD
 https://sxcce.dpdns.org/live/33534.m3u8
 
@@ -657,11 +675,17 @@ https://sxcce.dpdns.org/live/33533.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143843_ld_h15_aa.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 1 TELUGU FHD
 https://sxcce.dpdns.org/live/1455344.m3u8
 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540" group-title="MOVIES", IN| STAR JALSHA MOVIES FHD
-https://sxcce.dpdns.org/live/132121.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s144079_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR VIJAY FHD
+https://sxcce.dpdns.org/live/33621.m3u8
 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143818_ld_h15_aa.png?lock=720x540" group-title="INDIAN BANGLA", IN| STAR JALSHA FHD
-https://sxcce.dpdns.org/live/97525.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143842_ld_h15_aa.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 1 TAMIL
+https://sxcce.dpdns.org/live/132102.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s158352_ld_h15_ab.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 2 TAMIL
+https://sxcce.dpdns.org/live/1105697.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143833_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR PRAVAH FHD
+https://sxcce.dpdns.org/live/132110.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143852_ld_h15_aa.png?lock=720x540" group-title="INDIAN", IN| STAR SUVARNA FHD
 https://sxcce.dpdns.org/live/131998.m3u8
@@ -672,41 +696,11 @@ https://sxcce.dpdns.org/live/18362.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", IN| STAR SPORTS 1 KANNADA HD
 https://sxcce.dpdns.org/live/132082.m3u8
 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143835_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 FHD
-https://sxcce.dpdns.org/live/131389.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540" group-title="MOVIES", IN| STAR JALSHA MOVIES FHD
+https://sxcce.dpdns.org/live/132121.m3u8
 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143844_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 2 FHD
-https://sxcce.dpdns.org/live/131388.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143848_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS SELECT 1 FHD
-https://sxcce.dpdns.org/live/131387.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143850_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS SELECT 2 FHD
-https://sxcce.dpdns.org/live/131386.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/pk/d2.png" group-title="SPORTS", PK| STAR SPORTS 3 SD
-https://sxcce.dpdns.org/live/131385.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143839_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 HINDI FHD
-https://sxcce.dpdns.org/live/131384.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143842_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 TAMIL
-https://sxcce.dpdns.org/live/131383.m3u8
-
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", PK| STAR SPORTS 1 KANNADA
-https://sxcce.dpdns.org/live/131382.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/pk/st.png" group-title="INDIAN", PK| STAR ASIA NEWS FHD
-https://sxcce.dpdns.org/live/150153.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/isr/sp5st.png" group-title="SPORTS", IL| YES-SPORT 5 STARS HD
-https://sxcce.dpdns.org/live/33753.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 85 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
-https://sxcce.dpdns.org/live/1527872.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/MALAY/astrostrv.png" group-title="INDIAN", MY| STAR VIJAY HD
-https://sxcce.dpdns.org/live/34478.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143818_ld_h15_aa.png?lock=720x540" group-title="INDIAN BANGLA", IN| STAR JALSHA FHD
+https://sxcce.dpdns.org/live/97525.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540" group-title="MOVIES", BD| STAR JALSHA MOVIES FHD
 https://sxcce.dpdns.org/live/171505.m3u8
@@ -717,11 +711,17 @@ https://sxcce.dpdns.org/live/171457.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ban/strj.png" group-title="MOVIES", BD|  STAR JHALSA MOVIES
 https://sxcce.dpdns.org/live/171467.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/MALAY/astrostrv.png" group-title="INDIAN", MY| STAR VIJAY HD
+https://sxcce.dpdns.org/live/34478.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/MALAY/sg.png" group-title="INDIAN", SG| STAR VIJAY
 https://sxcce.dpdns.org/live/1177.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/MALAY/sg.png" group-title="INDIAN", SG| STAR VIJAY FHD
 https://sxcce.dpdns.org/live/1176.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 85 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
+https://sxcce.dpdns.org/live/1527872.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dRsacao.png" group-title="INDIAN", TH| HMONG STAR TV
 https://sxcce.dpdns.org/live/12676.m3u8
@@ -731,18 +731,6 @@ https://sxcce.dpdns.org/live/1171465.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/247.png" group-title="MOVIES", 24/7-EN - STAR TREK MOVIES
 https://sxcce.dpdns.org/live/1171685.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 031 [Dallas Stars vs. Montreal Canadiens Dec 27 6:30PM ET (2026-12-27 18:30:00)]
-https://sxcce.dpdns.org/live/29578.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 032 [Dallas Stars vs. Montreal Canadiens Dec 27 6:30PM ET (2026-12-27 18:30:05)]
-https://sxcce.dpdns.org/live/29577.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 298 [Hockey: Stars vs. Senators (Senators Broadcast) (2026-12-29 18:30:30)]
-https://sxcce.dpdns.org/live/1237610.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 299 [Hockey: Stars vs. Senators (Stars Broadcast) (2026-12-29 18:30:35)]
-https://sxcce.dpdns.org/live/1237609.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/xx/p18.png" group-title="INDIAN", XXX| STARS : ANGELA WHITE
 https://sxcce.dpdns.org/live/33709.m3u8
