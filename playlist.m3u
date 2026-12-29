@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-28 20:31:34 UTC
+# Playlist update dates and times: 2026-12-29 03:24:11 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -56,9 +56,6 @@ https://sxcce.dpdns.org/live/1342.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 24 [Iberia 1999 vs Red Star Belgrade 5:45 PM]
 https://sxcce.dpdns.org/live/1351.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
-https://sxcce.dpdns.org/live/1206613.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/stplay1/flg.png" group-title="INDIAN", AR-SP| StarzPlay /AD PREMIER 1 FHD
 https://sxcce.dpdns.org/live/1236874.m3u8
@@ -144,6 +141,9 @@ https://sxcce.dpdns.org/live/358745.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/starmov.png" group-title="MOVIES", OSN| OSN STAR MOVIES
 https://sxcce.dpdns.org/live/22824.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
+https://sxcce.dpdns.org/live/1206613.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/egyy/strcn2.png" group-title="MOVIES", EGY| STAR CINEMA 1
 https://sxcce.dpdns.org/live/2596.m3u8
 
@@ -212,6 +212,12 @@ https://sxcce.dpdns.org/live/30678.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/nl/VIDEOLAND.png" group-title="INDIAN", NL| VIDEOLAND PAWN STARTS HIT THE ROAD HD
 https://sxcce.dpdns.org/live/933221.m3u8
+
+#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/caedb8f78fec1a0c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FStar_Channel_2023.svg%2F960px-Star_Channel_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fnl%2Ffx.png" group-title="INDIAN", NL| STAR CHANNEL FHD
+https://sxcce.dpdns.org/live/825.m3u8
+
+#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/caedb8f78fec1a0c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FStar_Channel_2023.svg%2F960px-Star_Channel_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fnl%2Ffx.png" group-title="INDIAN", NL| STAR CHANNEL HD
+https://sxcce.dpdns.org/live/2916.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143839_ld_h15_aa.png?lock=720x540" group-title="SPORTS", UK-IN| STAR SPORTS 1 HINDI
 https://sxcce.dpdns.org/live/1481181.m3u8
@@ -341,12 +347,6 @@ https://sxcce.dpdns.org/live/100360.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/swz/str.png" group-title="INDIAN", SH| STAR TV HD
 https://sxcce.dpdns.org/live/31035.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/Latvia/starc.png" group-title="MOVIES", LV| STAR CINEMA FHD
-https://sxcce.dpdns.org/live/6587.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="INDIAN", LV| STAR FAMILY FHD
-https://sxcce.dpdns.org/live/6585.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/cz/flag.png" group-title="MOVIES", CZ| FILMBOX STARS
 https://sxcce.dpdns.org/live/102494.m3u8
@@ -513,14 +513,32 @@ https://sxcce.dpdns.org/live/32186.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/us/Victory.png" group-title="INDIAN", US| VICTORY+ 001 [THSCA Game of the Week : Frisco Lone Star at Melissa (2026-09-25 19:55:00)]
 https://sxcce.dpdns.org/live/1242875.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/cinemania.png" group-title="INDIAN", US| LEGO STAR WARS FHD
-https://sxcce.dpdns.org/live/1364842.m3u8
-
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/ca/AHL.png" group-title="INDIAN", US| AHL : Texas Stars
 https://sxcce.dpdns.org/live/910234.m3u8
+
+#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fstrchan.png" group-title="INDIAN", MX| STAR CHANNEL HD
+https://sxcce.dpdns.org/live/1209.m3u8
+
+#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/d436daee6ff5f4a7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5e%2FStar_TVE_2026.svg%2F960px-Star_TVE_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fflg.png" group-title="INDIAN", MX| STAR TVE HD
+https://sxcce.dpdns.org/live/3986.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
+https://sxcce.dpdns.org/live/31709.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dtbQzs4.png" group-title="INDIAN", CA| STARZ 2 HD
+https://sxcce.dpdns.org/live/31710.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/Latvia/starc.png" group-title="MOVIES", LV| STAR CINEMA FHD
+https://sxcce.dpdns.org/live/6587.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="INDIAN", LV| STAR FAMILY FHD
+https://sxcce.dpdns.org/live/6585.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/cinemania.png" group-title="INDIAN", US| LEGO STAR WARS FHD
+https://sxcce.dpdns.org/live/1364842.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 294 [FloHockey: STAR U18 Prep vs Wenatchee (Home) (2026-12-12 12:03:30)]
 https://sxcce.dpdns.org/live/1249357.m3u8
@@ -536,18 +554,6 @@ https://sxcce.dpdns.org/live/29372.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 498 [ESPN+: Stars vs. Blue (2026-12-30 20:01:15)]
 https://sxcce.dpdns.org/live/1342417.m3u8
-
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fstrchan.png" group-title="INDIAN", MX| STAR CHANNEL HD
-https://sxcce.dpdns.org/live/1209.m3u8
-
-#EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/d436daee6ff5f4a7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5e%2FStar_TVE_2026.svg%2F960px-Star_TVE_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fflg.png" group-title="INDIAN", MX| STAR TVE HD
-https://sxcce.dpdns.org/live/3986.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
-https://sxcce.dpdns.org/live/31709.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dtbQzs4.png" group-title="INDIAN", CA| STARZ 2 HD
-https://sxcce.dpdns.org/live/31710.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/car/starcmd.png" group-title="INDIAN", CAR| STAR COMEDY FHD
 https://sxcce.dpdns.org/live/96611.m3u8
