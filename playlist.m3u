@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-29 11:55:42 UTC
+# Playlist update dates and times: 2026-12-29 19:32:56 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -165,8 +165,8 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 36 [Stars vs. Senators | NHL.TV (2026-12-30 01:00:00)]
-https://sxcce.dpdns.org/live/1256224.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 25 [Stars vs. Senators | NHL.TV (2026-12-30 01:00:00)]
+https://sxcce.dpdns.org/live/1256235.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -251,15 +251,6 @@ https://sxcce.dpdns.org/live/1481190.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/dan/xtrs.png" group-title="INDIAN", BE| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/4068.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BE| OD DISNEY+ | STAR WARS ANDOR
-https://sxcce.dpdns.org/live/1315109.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BE| OD DISNEY+ | STAR WARS REBELS
-https://sxcce.dpdns.org/live/1315108.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BE| OD DISNEY+ | STAR WARS: THE BAD BATCH
-https://sxcce.dpdns.org/live/1315110.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/Radio.png" group-title="INDIAN", SW| STAR 70
 https://sxcce.dpdns.org/live/1231339.m3u8
