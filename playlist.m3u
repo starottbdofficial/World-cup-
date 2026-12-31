@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-31 11:50:29 UTC
+# Playlist update dates and times: 2026-12-31 19:23:30 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -96,28 +96,28 @@ https://sxcce.dpdns.org/live/1287690.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/flg.png" group-title="INDIAN", ✦●✦ STARZPLAY ✦●✦
 https://sxcce.dpdns.org/live/225572.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/adp1.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 FHD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335085.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 FHD
 https://sxcce.dpdns.org/live/5904.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/adp1.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 HEVC
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335085.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 HEVC
 https://sxcce.dpdns.org/live/1155.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/adp1.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 HD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335085.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 HD
 https://sxcce.dpdns.org/live/5903.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/adp1.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 SD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335085.png" group-title="SPORTS", AR| STARZPLAY SPORTS 1 SD
 https://sxcce.dpdns.org/live/5902.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/sadh2.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 FHD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335118.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 FHD
 https://sxcce.dpdns.org/live/5901.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/FCB/flg.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 HEVC
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335118.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 HEVC
 https://sxcce.dpdns.org/live/1154.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/sadh2.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 HD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335118.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 HD
 https://sxcce.dpdns.org/live/5900.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/stplay1/sadh2.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 SD
+#EXTINF:-1 tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1788335118.png" group-title="SPORTS", AR| STARZPLAY SPORTS 2 SD
 https://sxcce.dpdns.org/live/5899.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/flg.png" group-title="SPORTS", AR| STARZPLAY SPORT 3 FHD
@@ -165,11 +165,11 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 35 [Rangers vs. Stars | NHL.TV (2027-01-01 03:00:00)]
-https://sxcce.dpdns.org/live/1256225.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 22 [Rangers vs. Stars | NHL.TV (2027-01-01 03:00:00)]
+https://sxcce.dpdns.org/live/1256238.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 42 [Mighty Blackpool FC vs. Diamond Stars FC | Premier League - Sierra Leone (2027-01-01 17:15:00)]
-https://sxcce.dpdns.org/live/1256218.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 29 [Mighty Blackpool FC vs. Diamond Stars FC | Premier League - Sierra Leone (2027-01-01 17:15:00)]
+https://sxcce.dpdns.org/live/1256231.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -552,14 +552,17 @@ https://sxcce.dpdns.org/live/1209.m3u8
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/d436daee6ff5f4a7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5e%2FStar_TVE_2026.svg%2F960px-Star_TVE_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fflg.png" group-title="INDIAN", MX| STAR TVE HD
 https://sxcce.dpdns.org/live/3986.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", MX| DISNEY+ 023 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
+https://sxcce.dpdns.org/live/1484848.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/car/starcmd.png" group-title="INDIAN", CAR| STAR COMEDY FHD
 https://sxcce.dpdns.org/live/96611.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/car/suu.png" group-title="INDIAN", SU| BORN TO BE A STAR
 https://sxcce.dpdns.org/live/989692.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 022 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
-https://sxcce.dpdns.org/live/1484757.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 021 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
+https://sxcce.dpdns.org/live/1484756.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 031 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
 https://sxcce.dpdns.org/live/1484766.m3u8
@@ -714,8 +717,8 @@ https://sxcce.dpdns.org/live/150153.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/isr/sp5st.png" group-title="SPORTS", IL| YES-SPORT 5 STARS HD
 https://sxcce.dpdns.org/live/33753.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 88 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
-https://sxcce.dpdns.org/live/1527875.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 82 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
+https://sxcce.dpdns.org/live/1527869.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/MALAY/astrostrv.png" group-title="INDIAN", MY| STAR VIJAY HD
 https://sxcce.dpdns.org/live/34478.m3u8
