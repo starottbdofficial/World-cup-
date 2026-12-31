@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-30 22:37:36 UTC
+# Playlist update dates and times: 2026-12-31 03:19:42 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -50,6 +50,12 @@ https://sxcce.dpdns.org/live/1470723.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", ASIA-IN| STAR SPORTS 1 KANNADA HD
 https://sxcce.dpdns.org/live/1470724.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 15 [Red Star Belgrade vs Trabzonspor 8:00 PM]
+https://sxcce.dpdns.org/live/1342.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 24 [Iberia 1999 vs Red Star Belgrade 5:45 PM]
+https://sxcce.dpdns.org/live/1351.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/stplay1/flg.png" group-title="INDIAN", AR-SP| StarzPlay /AD PREMIER 1 FHD
 https://sxcce.dpdns.org/live/1236874.m3u8
@@ -146,12 +152,6 @@ https://sxcce.dpdns.org/live/33371.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/af/star.png" group-title="MUSIC", MUSIC| STAR TV HD
 https://sxcce.dpdns.org/live/160291.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 15 [Red Star Belgrade vs Trabzonspor 8:00 PM]
-https://sxcce.dpdns.org/live/1342.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 24 [Iberia 1999 vs Red Star Belgrade 5:45 PM]
-https://sxcce.dpdns.org/live/1351.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS FHD
 https://sxcce.dpdns.org/live/671.m3u8
