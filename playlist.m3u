@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2026-12-31 03:19:42 UTC
+# Playlist update dates and times: 2026-12-31 11:50:29 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -165,8 +165,11 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 46 [Rangers vs. Stars | NHL.TV (2027-01-01 03:00:00)]
-https://sxcce.dpdns.org/live/1256214.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 35 [Rangers vs. Stars | NHL.TV (2027-01-01 03:00:00)]
+https://sxcce.dpdns.org/live/1256225.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 42 [Mighty Blackpool FC vs. Diamond Stars FC | Premier League - Sierra Leone (2027-01-01 17:15:00)]
+https://sxcce.dpdns.org/live/1256218.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -519,6 +522,9 @@ https://sxcce.dpdns.org/live/1249357.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
 https://sxcce.dpdns.org/live/1249332.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL LIVE 08 [9pm Rangers @ Stars]
+https://sxcce.dpdns.org/live/173936.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
 
@@ -530,6 +536,9 @@ https://sxcce.dpdns.org/live/1364842.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/Victory.png" group-title="INDIAN", US| VICTORY+ 001 [THSCA Game of the Week : Frisco Lone Star at Melissa (2026-09-25 19:55:00)]
 https://sxcce.dpdns.org/live/1242875.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/fr/AMAZON%20PRIME.png" group-title="INDIAN", CA| PRIME CA 037 [Rangers vs. Stars (2026-12-31 20:58:00)]
+https://sxcce.dpdns.org/live/1470196.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
 https://sxcce.dpdns.org/live/31709.m3u8
@@ -549,8 +558,14 @@ https://sxcce.dpdns.org/live/96611.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/car/suu.png" group-title="INDIAN", SU| BORN TO BE A STAR
 https://sxcce.dpdns.org/live/989692.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 035 [NBA G League - Salt Lake City Stars vs. Oklahoma City Blue (2026-12-31 01:00:00)]
-https://sxcce.dpdns.org/live/1484770.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 022 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
+https://sxcce.dpdns.org/live/1484757.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 031 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
+https://sxcce.dpdns.org/live/1484766.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 041 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
+https://sxcce.dpdns.org/live/1484776.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2FBR%2Fflag.png" group-title="INDIAN", BR| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/6098.m3u8
@@ -729,14 +744,11 @@ https://sxcce.dpdns.org/live/1171465.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/247.png" group-title="MOVIES", 24/7-EN - STAR TREK MOVIES
 https://sxcce.dpdns.org/live/1171685.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 129 [Salt Lake City Stars vs. Oklahoma City Blue Dec 30 8:00PM ET (2026-12-30 20:00:20)]
-https://sxcce.dpdns.org/live/29480.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 164 [New York Rangers vs. Dallas Stars Dec 31 8:30PM ET (2026-12-31 20:30:05)]
+https://sxcce.dpdns.org/live/29445.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 319 [Hockey: Rangers vs. Stars (Stars Broadcast) (2026-12-31 20:30:00)]
-https://sxcce.dpdns.org/live/1237589.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 320 [Hockey: Rangers vs. Stars (Rangers Broadcast) (2026-12-31 20:30:05)]
-https://sxcce.dpdns.org/live/1237676.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 165 [New York Rangers vs. Dallas Stars Dec 31 8:30PM ET (2026-12-31 20:30:10)]
+https://sxcce.dpdns.org/live/29444.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/xx/p18.png" group-title="INDIAN", XXX| STARS : ANGELA WHITE
 https://sxcce.dpdns.org/live/33709.m3u8
