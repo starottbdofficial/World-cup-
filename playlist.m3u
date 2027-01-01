@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2027-01-01 09:09:19 UTC
+# Playlist update dates and times: 2027-01-01 17:53:12 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -50,9 +50,6 @@ https://sxcce.dpdns.org/live/1470723.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", ASIA-IN| STAR SPORTS 1 KANNADA HD
 https://sxcce.dpdns.org/live/1470724.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
-https://sxcce.dpdns.org/live/1206613.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/uk/uefa.png" group-title="INDIAN", PPV| UEFA 15 [Red Star Belgrade vs Trabzonspor 8:00 PM]
 https://sxcce.dpdns.org/live/1342.m3u8
@@ -144,6 +141,9 @@ https://sxcce.dpdns.org/live/358745.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/starmov.png" group-title="MOVIES", OSN| OSN STAR MOVIES
 https://sxcce.dpdns.org/live/22824.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/arvip1/relax.png" group-title="INDIAN", VIP| RELAX STARDUST
+https://sxcce.dpdns.org/live/1206613.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/egyy/strcn2.png" group-title="MOVIES", EGY| STAR CINEMA 1
 https://sxcce.dpdns.org/live/2596.m3u8
 
@@ -165,14 +165,17 @@ https://sxcce.dpdns.org/live/673.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="SPORTS", FR| TRACE SPORT STARS SD
 https://sxcce.dpdns.org/live/2200.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 10 [Rangers vs. Stars | NHL.TV (2027-01-01 03:00:00)]
-https://sxcce.dpdns.org/live/1256251.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 17 [Mighty Blackpool FC vs. Diamond Stars FC | Premier League - Sierra Leone (2027-01-01 17:15:00)]
-https://sxcce.dpdns.org/live/1256243.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="INDIAN", FR| DAZN 07 [Mighty Blackpool FC vs. Diamond Stars FC | Premier League - Sierra Leone (2027-01-01 17:15:00)]
+https://sxcce.dpdns.org/live/1256254.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", FR| DISNEY EVENTS 41 [Basket - All Star Game (2027-01-02 16:35:00)]
 https://sxcce.dpdns.org/live/1523244.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/fr/AMAZON%20PRIME.png" group-title="INDIAN", FR| PRIME FR 005 [Ski de fond : Coupe du monde Tour de ski: Les Rousses : Mass start classic 20km Dames (2027-01-02 09:13:00)]
+https://sxcce.dpdns.org/live/1461765.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/fr/AMAZON%20PRIME.png" group-title="INDIAN", FR| PRIME FR 017 [Les Rousses | Mass Start Classique 20km (F) Coupe du monde FIS – Tour de Ski (2027-01-02 09:13:00)]
+https://sxcce.dpdns.org/live/1461777.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="INDIAN", ES| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/30958.m3u8
@@ -276,6 +279,12 @@ https://sxcce.dpdns.org/live/1231337.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/Radio.png" group-title="INDIAN", SW| STAR FM
 https://sxcce.dpdns.org/live/1231336.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", SW| TV4 STARS HD
+https://sxcce.dpdns.org/live/2946.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", SW| TV4 STARS FHD
+https://sxcce.dpdns.org/live/71585.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", Dk| TV4 Stars HD
 https://sxcce.dpdns.org/live/1174789.m3u8
 
@@ -284,6 +293,12 @@ https://sxcce.dpdns.org/live/918109.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/fin/C MORE STARS.png" group-title="INDIAN", FI| C MORE STARS HD
 https://sxcce.dpdns.org/live/96576.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", NO| TV4 Stars
+https://sxcce.dpdns.org/live/1172811.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/fin/C MORE STARS.png" group-title="INDIAN", NO| C MORE STARS FHD
+https://sxcce.dpdns.org/live/22389.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NdITPCk.png" group-title="INDIAN", PL| STARS TV HD
 https://sxcce.dpdns.org/live/22541.m3u8
@@ -302,18 +317,6 @@ https://sxcce.dpdns.org/live/3349.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/rom/flmbxpls.png" group-title="MOVIES", RO| FILMBOX STARS HD
 https://sxcce.dpdns.org/live/31276.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", SW| TV4 STARS HD
-https://sxcce.dpdns.org/live/2946.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", SW| TV4 STARS FHD
-https://sxcce.dpdns.org/live/71585.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Sn7QnZa.png" group-title="INDIAN", NO| TV4 Stars
-https://sxcce.dpdns.org/live/1172811.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/fin/C MORE STARS.png" group-title="INDIAN", NO| C MORE STARS FHD
-https://sxcce.dpdns.org/live/22389.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DdZH49P.png" group-title="MOVIES", BG| MOVIE STAR HD
 https://sxcce.dpdns.org/live/29892.m3u8
@@ -525,9 +528,6 @@ https://sxcce.dpdns.org/live/1249357.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
 https://sxcce.dpdns.org/live/1249332.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL LIVE 08 [9pm Rangers @ Stars]
-https://sxcce.dpdns.org/live/173936.m3u8
-
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
 
@@ -540,20 +540,11 @@ https://sxcce.dpdns.org/live/1364842.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/us/Victory.png" group-title="INDIAN", US| VICTORY+ 001 [THSCA Game of the Week : Frisco Lone Star at Melissa (2026-09-25 19:55:00)]
 https://sxcce.dpdns.org/live/1242875.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 164 [New York Rangers vs. Dallas Stars Dec 31 8:30PM ET (2026-12-31 20:30:05)]
-https://sxcce.dpdns.org/live/29445.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 165 [New York Rangers vs. Dallas Stars Dec 31 8:30PM ET (2026-12-31 20:30:10)]
-https://sxcce.dpdns.org/live/29444.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Crc1DgP.png" group-title="INDIAN", CA| STARZ 1 HD
 https://sxcce.dpdns.org/live/31709.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dtbQzs4.png" group-title="INDIAN", CA| STARZ 2 HD
 https://sxcce.dpdns.org/live/31710.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/fr/AMAZON%20PRIME.png" group-title="INDIAN", CA| PRIME CA 014 [Rangers vs. Stars (2026-12-31 20:58:00)]
-https://sxcce.dpdns.org/live/1470173.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fmex%2Fstrchan.png" group-title="INDIAN", MX| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/1209.m3u8
@@ -567,17 +558,14 @@ https://sxcce.dpdns.org/live/1484848.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/car/starcmd.png" group-title="INDIAN", CAR| STAR COMEDY FHD
 https://sxcce.dpdns.org/live/96611.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/displus.png" group-title="CARTOON", BR| DISNEY+ 004 [National Hockey League - New York Rangers vs. Dallas Stars (2027-01-01 01:30:00)]
-https://sxcce.dpdns.org/live/1484739.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/car/suu.png" group-title="INDIAN", SU| BORN TO BE A STAR
+https://sxcce.dpdns.org/live/989692.m3u8
 
 #EXTINF:-1 tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2FBR%2Fflag.png" group-title="INDIAN", BR| STAR CHANNEL HD
 https://sxcce.dpdns.org/live/6098.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/uru/flg.png" group-title="INDIAN", UY| STAR CHANNEL
 https://sxcce.dpdns.org/live/1453259.m3u8
-
-#EXTINF:-1 tvg-logo="https://lo1.in/car/suu.png" group-title="INDIAN", SU| BORN TO BE A STAR
-https://sxcce.dpdns.org/live/989692.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143840_ld_h15_aa.png?lock=720x540" group-title="SPORTS", BAB| STAR SPORTS 1 KANNADA HD
 https://sxcce.dpdns.org/live/778414.m3u8
@@ -720,8 +708,8 @@ https://sxcce.dpdns.org/live/150153.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/isr/sp5st.png" group-title="SPORTS", IL| YES-SPORT 5 STARS HD
 https://sxcce.dpdns.org/live/33753.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 82 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
-https://sxcce.dpdns.org/live/1527869.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/aust/stan.png" group-title="SPORTS", AU| STAN SPORT BG 78 [Future Stars Showdown Opening Week Australian Open 2027 (2027-01-15 19:00:50)]
+https://sxcce.dpdns.org/live/1527865.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/MALAY/astrostrv.png" group-title="INDIAN", MY| STAR VIJAY HD
 https://sxcce.dpdns.org/live/34478.m3u8
@@ -749,6 +737,12 @@ https://sxcce.dpdns.org/live/1171465.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/247.png" group-title="MOVIES", 24/7-EN - STAR TREK MOVIES
 https://sxcce.dpdns.org/live/1171685.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 453 [NHL: Blackhawks vs. Stars (Stars Broadcast) (2027-01-02 19:30:00)]
+https://sxcce.dpdns.org/live/1342462.m3u8
+
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 454 [NHL: Blackhawks vs. Stars (Blackhawks Broadcast) (2027-01-02 19:30:05)]
+https://sxcce.dpdns.org/live/1342461.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/xx/p18.png" group-title="INDIAN", XXX| STARS : ANGELA WHITE
 https://sxcce.dpdns.org/live/33709.m3u8
