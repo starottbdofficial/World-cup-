@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist update dates and times: 2027-01-02 04:29:17 UTC
+# Playlist update dates and times: 2027-01-02 11:53:57 UTC
 # Playlist owner: STAR OTT BD
 # Playlist Creator: MD shakib Hasan
 # Website: https://www.ibstvbd.com
@@ -522,6 +522,9 @@ https://sxcce.dpdns.org/live/1249357.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/ppvs/FLOSPORTS.png" group-title="SPORTS", US| FLO SPORTS 319 [FloHockey: STAR HA vs Yale (Home) (2026-12-12 12:45:10)]
 https://sxcce.dpdns.org/live/1249332.m3u8
 
+#EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL LIVE 10 [8pm Blackhawks @ Stars]
+https://sxcce.dpdns.org/live/173934.m3u8
+
 #EXTINF:-1 tvg-logo="https://lo1.in/us/nhl.png" group-title="INDIAN", US| NHL DALLAS STARS HD
 https://sxcce.dpdns.org/live/18783.m3u8
 
@@ -732,11 +735,11 @@ https://sxcce.dpdns.org/live/1171465.m3u8
 #EXTINF:-1 tvg-logo="https://lo1.in/FCB/247.png" group-title="MOVIES", 24/7-EN - STAR TREK MOVIES
 https://sxcce.dpdns.org/live/1171685.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 453 [NHL: Blackhawks vs. Stars (Stars Broadcast) (2027-01-02 19:30:00)]
-https://sxcce.dpdns.org/live/1342462.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 286 [Chicago Blackhawks vs. Dallas Stars Jan 02 7:30PM ET (2027-01-02 19:30:00)]
+https://sxcce.dpdns.org/live/1237622.m3u8
 
-#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 454 [NHL: Blackhawks vs. Stars (Blackhawks Broadcast) (2027-01-02 19:30:05)]
-https://sxcce.dpdns.org/live/1342461.m3u8
+#EXTINF:-1 tvg-logo="https://lo1.in/us/esp1.png" group-title="SPORTS", US| ESPN+ 287 [Chicago Blackhawks vs. Dallas Stars Jan 02 7:30PM ET (2027-01-02 19:30:05)]
+https://sxcce.dpdns.org/live/1237621.m3u8
 
 #EXTINF:-1 tvg-logo="https://lo1.in/xx/p18.png" group-title="INDIAN", XXX| STARS : ANGELA WHITE
 https://sxcce.dpdns.org/live/33709.m3u8
